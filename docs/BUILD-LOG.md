@@ -103,3 +103,13 @@ All behavior lives in two snippets: [`snippets/shell-css.html`](../snippets/shel
 - The bio became "Life in the Den, and the world outside of it."
 - Novamira now asks for approval on higher-risk AI changes. `builders/ab.sh` sends a plain-language summary, a risk level and a request code with every call.
 - Lesson: Elementor keeps a per-page copy of Global Class CSS. After rebuilding a page, clear Elementor's CSS (`flush.sh`) or new elements can show up unstyled.
+
+## Planned: The Porch Light issues in the Study
+
+Waiting for the first Substack issue (decided Dec 3, 2026).
+
+- **Approach:** cards in the site's own glass style for single posts, each linking to the post on Substack in a new tab. Substack's official post embed was ruled out because its white card can't be restyled. Linking out also suits paid posts later, since Substack handles who can read what.
+- **Content type:** "Porch Light issues" (ACF): title, cover image, publish date, Substack link, Free or Paid (shown as a small label on the card), optional subtitle.
+- **Study layout:** the newest issue as a large feature at the top, older issues in a grid below, newest first, and a "Join the Substack" button at the bottom.
+- **Sections:** the Study's placeholder tiles become filters if the Substack uses matching sections or tags; otherwise they are removed.
+- **Later:** cards could be created automatically from the Substack feed, which lists free and paid posts.
