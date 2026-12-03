@@ -2,7 +2,7 @@ exec(open("./dd.py").read())
 import copy
 t122=json.load(open(S+"/data/coming-soon-template.json"))["data"]["content"]
 form=copy.deepcopy([e for e in t122[1]["elements"][0]["elements"] if e["id"]=="soon-form-wrap"][0]["elements"][0])
-form["id"]="lk-form"; form["settings"].update({"form_id":"links-signup","button_text":"Join the list","success_message":"You're on the list. See you at the door."})
+form["id"]="lk-form-unused"; form["settings"].update({"form_id":"links-signup","button_text":"Join the list","success_message":"You're on the list. See you at the door."})
 BODY={"font-family":HG,"font-size":15,"font-weight":"500","color":"#F6F1EA","margin":m0()}
 # background: porch photo, fixed
 bg=cssid(div("lk-bg",[img("lk-bg-img",BG["frontdoor"],d={"width":pct(100),"height":pct(100),"object-fit":"cover","display":"block"})],
@@ -29,11 +29,10 @@ panel=cssid(div("lk-panel",[
     node("lk-wordmark",None,{"tag":"span","title":"Donny's Den","link":link("/")},None,widget="e-heading",g=("wordmark",)),
     img("lk-avatar",170,d={"width":96,"height":96,"object-fit":"cover","display":"block","border-radius":999,"margin":mt(18),"border-width":2,"border-style":"solid","border-color":"#F2D39B66"}),
     h("lk-name","Donnell Ray","h1",d={"font-family":NR,"font-size":32,"font-weight":"600","color":"#F6F1EA","margin":mt(14),"line-height":{"size":1.1,"unit":"em"}},t={"font-size":28}),
-    p("lk-bio","Technologist and Creator.",g=("room-line",),d={"text-align":"center","margin":mt(6)}),
-    p("lk-bio-2","These are the stories from the Den.",g=("room-line",),d={"text-align":"center","margin":mt(2)}),
-    label("lk-list-label","Get on the list"),
-    div("lk-form-wrap",[form],d={"width":pct(100)}),
-    p("lk-note","No spam. One letter when the doors open, then only when the light's on.",g=("small",),d={"text-align":"center","margin":mt(8)}),
+    p("lk-bio","Life in the Den, and the world outside of it.",g=("room-line",),d={"text-align":"center","margin":mt(6)}),
+    p("lk-list-label","The Porch Light",g=("section-label",),d={"margin":{"block-start":26,"inline-end":0,"block-end":10,"inline-start":0},"text-align":"center","align-self":"stretch"}),
+    div("lk-substack-wrap",[node("lk-substack-join",None,{"text":"Join the Substack","link":link("https://donnellsray.substack.com/subscribe",True)},{"width":pct(100),"min-height":50,"justify-content":"center"},widget="e-button",g=("btn",))],d={"width":pct(100)}),
+    p("lk-note","Focusing on the culture and open doors to: event tickets, PR opportunities, brand campaigns, masterclasses and more.",g=("small",),d={"text-align":"center","margin":mt(8),"max-width":{"size":44,"unit":"ch"},"line-height":{"size":1.5,"unit":"em"}}),
     cssid(node("lk-links-toggle","e-flexbox",{"tag":"button"},{**rowf(12),"justify-content":"space-between","min-height":58,"padding":pad(12,20),"width":pct(100),"margin":mt(26)},
         h={"background":{"color":"#FFFFFF1F"}},
         kids=[span("lk-links-toggle-name","All my links",d={**BODY,"font-size":16,"flex":{"$$type":"flex","value":{"flexGrow":{"$$type":"number","value":1},"flexShrink":{"$$type":"number","value":1},"flexBasis":{"$$type":"size","value":{"size":0,"unit":"px"}}}},"text-align":"start"}),

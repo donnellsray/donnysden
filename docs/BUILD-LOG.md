@@ -95,3 +95,11 @@ All behavior lives in two snippets: [`snippets/shell-css.html`](../snippets/shel
 - **Verification after every change:** screenshots at phone and desktop sizes, keyboard tests and console checks caught layout bugs before Donnell saw them.
 - **Small, reversible steps:** pages went to the trash rather than being deleted, and each change was logged.
 - **Limits hit:** Instagram blocks automated image downloads, so thumbnails were uploaded by hand. A cloud container reset wiped local scripts mid-project, and only the most recent builders survive here. The WordPress login moved into an encrypted environment secret.
+
+## The Porch Light on Substack (Dec 3, 2026)
+
+- The /links/ email form was replaced by a **"Join the Substack"** button that opens `donnellsray.substack.com/subscribe` in a new tab, under the heading **The Porch Light**. The 1 signup the old form had collected was exported first.
+- Substack's iframe embed was tried on a private preview page. It works, but its white card and orange button can't be restyled to match the glass, so the button version won.
+- The bio became "Life in the Den, and the world outside of it."
+- Novamira now asks for approval on higher-risk AI changes. `builders/ab.sh` sends a plain-language summary, a risk level and a request code with every call.
+- Lesson: Elementor keeps a per-page copy of Global Class CSS. After rebuilding a page, clear Elementor's CSS (`flush.sh`) or new elements can show up unstyled.
